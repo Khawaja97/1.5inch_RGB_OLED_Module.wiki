@@ -17,3 +17,7 @@ Connect your Arduino Uno to your computer and upload the code.
 Here is a working demo:
 
 [Working Demo for OLED](https://www.youtube.com/watch?v=Ep0zJwLCpAc)
+
+Note: All the code and libraries have been taken from:
+
+https://www.waveshare.com/wiki/1.5inch_RGB_OLED_Module
